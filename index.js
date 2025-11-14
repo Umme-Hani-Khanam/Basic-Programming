@@ -13,4 +13,11 @@ function isPrime(num)
     }
     return true;
 }
-isPrime(11)
+function evenOdd(num){
+    if(num%2==0)
+    {
+        return true
+    }
+    return false;
+
+}
